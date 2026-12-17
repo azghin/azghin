@@ -183,7 +183,7 @@ export default function Home() {
           <span>DESIGNED & BUILT WITH INTENTION.</span>
           <div className="social-links">
             <a href="https://github.com/azghin" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17} /></a>
-            <a href="https://linkedin.com/in/azghin-abdelkarim-7b4665248" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
+            <a href="https://linkedin.com/in/azghin-abdelkarim" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
           </div>
           <span className="copyright">© {new Date().getFullYear()} AZGHIN ABDELKARIM</span>
         </footer>
